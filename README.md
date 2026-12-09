@@ -6,11 +6,12 @@ A **34 × 27 mm** through-hole analog inverter built around an **OP177 in PDIP-8
 
 ## Start here
 
-**Tooling:** The complete milling sequence uses a V-bit, drills, and an end mill. See the [V-bit-only geometry check](V-BIT-ONLY.md) before selecting jobs.
+**Machining with only a V-bit?** Use the [surface-wired variant](v-bit-only/README.md) and its [single Candle file](v-bit-only/Candle/01-vbit-isolation.nc). The drilled version shown above uses a V-bit, drills, and an end mill.
 
 | Task | Open |
 | --- | --- |
-| Send milling jobs to Candle on double-sided stock | [Candle file list and run order](double-sided/cam/README.md) |
+| Mill with just a 30° V-bit, including on double-sided stock | [One-job surface-wired version](v-bit-only/README.md) |
+| Send through-hole milling jobs to Candle on double-sided stock | [Candle file list and run order](double-sided/cam/README.md) |
 | Set up the spoilboard, flip, and check registration | [Double-sided milling and assembly guide](double-sided/README.md) |
 | Inspect the mirrored layers and paths in FlatCAM | [Double-sided FlatCAM project](double-sided/MC-inverter-double-sided.FlatPrj) |
 | Review or edit the circuit board in KiCad | [KiCad PCB](signal_inverter.kicad_pcb) and [local footprints](Inverter.pretty/) |

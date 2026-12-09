@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "SurfaceWire") (type "KiCad") (uri "${KIPRJMOD}/SurfaceWire.pretty") (options "") (descr "")))

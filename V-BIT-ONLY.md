@@ -1,6 +1,6 @@
-# V-bit-only fabrication status
+# V-bit-only options
 
-The current PCB has through-hole parts, unplated registration holes, and a through-cut perimeter. The genuine V-bit jobs are **`02-solder-isolation.nc`** and **`06-component-plane.nc`** in [the double-sided job set](double-sided/cam/README.md), plus **`01-isolation.nc`** in [the single-sided set](cam/README.md). The component, registration, and profile jobs require the tools listed for them. A complete V-bit-only run has not been validated.
+The [surface-wired variant](v-bit-only/README.md) avoids drilling and cutout and runs with one V-bit file. The original PCB has through-hole parts, unplated registration holes, and a through-cut perimeter. The genuine V-bit jobs are **`02-solder-isolation.nc`** and **`06-component-plane.nc`** in [the double-sided job set](double-sided/cam/README.md), plus **`01-isolation.nc`** in [the single-sided set](cam/README.md). The component, registration, and profile jobs require the tools listed for them. The original through-hole board retains the mixed-tool workflow.
 
 ## Geometry check
 

@@ -1,0 +1,18 @@
+{
+  "solder_lands": 19,
+  "connected_nets": 6,
+  "ground_pour_regions": 1,
+  "ground_lands": 4,
+  "decorative_copper_islands": 2,
+  "drills": 0,
+  "outline_jobs": 0,
+  "minimum_cut_Z_mm": -0.05,
+  "nominal_cutter_width_mm": 0.126795,
+  "isolation_loops": 20,
+  "cutting_XY_extents_mm": [
+    1.747,
+    2.747,
+    32.578,
+    25.753
+  ]
+}

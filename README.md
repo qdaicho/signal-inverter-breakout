@@ -1,5 +1,6 @@
 # MC signal inverter breakout
 
+**Current SMA revision:** [Wide-trace board, connector fit check, render and matching Candle files](sma-wide/README.md). The wire-input board below uses the earlier machining files.
 A **34 × 27 mm** through-hole analog inverter built around an **OP177 in PDIP-8**, two **4.99 kΩ** resistors, and a **±15 V** supply. The nominal gain is −1. The solder-side copper carries the MC mark.
 
 ![KiCad 3D render showing the installed OP177 and two axial resistors](renders/assembled.jpg)

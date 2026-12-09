@@ -1,5 +1,7 @@
 # MC inverter on double-sided copper clad
 
+**Using the V-bit and a corn end mill?** Follow the [two-cutter file list and test procedure](two-tool/README.md). Use the setup and flip instructions below for the shared XY datum and hole checks.
+
 [Files to load in Candle](cam/README.md) · [Project home](../README.md)
 
 The native FlatCAM **2-Sided Tool** mirrors the component-face objects around **Y at X19 mm** and generates the alignment Excellon from one seed at **X5 Y33**. The original tool creates the other hole at **X33 Y33**. Here the solder side is the first machining face. The component side is the flipped face. The board is 34 × 27 mm and the blank needs at least 38 × 36 mm plus space for clamping. The supplied jobs target GRBL, 1.6 mm stock, and a sacrificial spoilboard.

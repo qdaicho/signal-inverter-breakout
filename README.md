@@ -6,6 +6,8 @@ A **34 × 27 mm** through-hole analog inverter built around an **OP177 in PDIP-8
 
 ## Start here
 
+**Original through-hole board with two cutters:** use the [30° V-bit and 0.80 mm corn end mill jobs](double-sided/two-tool/README.md).
+
 **Machining with only a V-bit?** Use the [surface-wired variant](v-bit-only/README.md) and its [single Candle file](v-bit-only/Candle/01-vbit-isolation.nc). The drilled version shown above uses a V-bit, drills, and an end mill.
 
 | Task | Open |

@@ -1,5 +1,7 @@
 # MC signal inverter breakout
 
+**Already completed 01 and 02?** [Resume with the faster 03, 06 and 07 files](sma-wide/candle/fast/README.md). Run 03 with the corn mill, flip once, run 06 with the V-bit, then finish with 07 and the corn mill.
+
 The current **34 × 27 mm SMA board** is a unity-gain inverter built around a through-hole OP177 and two 4.99 kΩ resistors. The input and output SMA jacks share ground. Two wire pads accept the ±15 V supply rails.
 
 [![KiCad component-side render showing both edge-launch SMA jacks, the OP177, two axial resistors, and power pads J5 and J6](sma-wide/assembled.jpg)](sma-wide/assembled.jpg)

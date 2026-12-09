@@ -1,5 +1,7 @@
 # MC SMA inverter · 34 × 27 mm
 
+**Already completed 01 and 02?** [Resume with the faster 03, 06 and 07 files](candle/fast/README.md). Run 03 with the corn mill, flip once, run 06 with the V-bit, then finish with 07 and the corn mill.
+
 [KiCad board](MC-SMA.kicad_pcb) · [Component render](assembled.jpg) · [Full-size SMA fit check](fit-check.svg) · [Candle jobs](candle/)
 
 J1 is the input next to R1. J2 is the output. Install both SMA center contacts on the solder side, with the threaded ends facing outwards. Solder both pairs of shell tabs to the ground copper. Install short solid wire through W1, W2 and W3, solder each on both faces and trim flush before fitting the jacks. Both shields and OP177 pin 3 share ground. J5 takes +15 V and J6 takes −15 V. The supply midpoint must already share the signal ground externally for this two-wire rail connection. Use a high-impedance scope input.

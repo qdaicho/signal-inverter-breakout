@@ -1,5 +1,7 @@
 # Candle files for single-sided stock
 
+**V-bit file: `01-isolation.nc`.** The complete job requires the drills and outline cutter shown below. [V-bit-only geometry check](../V-BIT-ONLY.md)
+
 This is the alternate setup for a 1.6 mm blank with a **bare component face**. Clamp it copper-side up and keep it in one orientation. Use the [double-sided jobs](../double-sided/cam/README.md) for stock with copper on both faces.
 
 Load each `.nc` individually in Candle. Keep XY zero fixed across tool changes and reset Z at the copper surface.

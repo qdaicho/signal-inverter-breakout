@@ -1,5 +1,7 @@
 # Candle files for the double-sided board
 
+**V-bit files: `02-solder-isolation.nc` and `06-component-plane.nc`.** The complete job requires the other tools shown below. [V-bit-only geometry check](../../V-BIT-ONLY.md)
+
 Open the **seven `.nc` files below individually in Candle**, using **File → Open**. These jobs use absolute metric GRBL coordinates. Preview each file before sending it, keep the same XY datum throughout, and re-zero Z on the copper after each tool change and after the flip.
 
 | Order | File to load in Candle | Tool and depth |

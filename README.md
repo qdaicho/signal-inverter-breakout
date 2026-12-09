@@ -6,6 +6,8 @@ A **34 × 27 mm** through-hole analog inverter built around an **OP177 in PDIP-8
 
 ## Start here
 
+**Tooling:** The complete milling sequence uses a V-bit, drills, and an end mill. See the [V-bit-only geometry check](V-BIT-ONLY.md) before selecting jobs.
+
 | Task | Open |
 | --- | --- |
 | Send milling jobs to Candle on double-sided stock | [Candle file list and run order](double-sided/cam/README.md) |
